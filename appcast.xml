@@ -130,5 +130,22 @@
         type="application/octet-stream" />
     </item>
 
+    <item>
+      <title>Version 2.1.68</title>
+      <pubDate>Wed, 02 Dec 2026 19:04:55 +0000</pubDate>
+      <sparkle:version>68</sparkle:version>
+      <sparkle:shortVersionString>2.1.68</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/bm888/mac-screen-utilities-releases/releases/latest</link>
+      <sparkle:informationalUpdate>
+        <sparkle:belowVersion>62</sparkle:belowVersion>
+      </sparkle:informationalUpdate>
+      <enclosure
+        url="https://github.com/bm888/mac-screen-utilities-releases/releases/download/v2.1.68/MacScreenUtilities-2.1.68.zip"
+        sparkle:edSignature="tPt0pJju8yvkjFY3BNXVRU42fng9juO/o9i16mmTGZ9GXPKMi4WSz6Xwte9dkoYjd0Ad8uI46IQr/JlyYfT/Dw=="
+        length="1425511"
+        type="application/octet-stream" />
+    </item>
+
   </channel>
 </rss>
